@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Integra Health & Sport - Contacto</title>
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/css/global.css" />
+    <link rel="stylesheet" href="/static/css/contactos.css" />
+    <link
+      rel="icon"
+      href="/static/img/logo-small.png"
+      type="image/jpeg"
+      alt="integra"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="nav-container">
+        <a href="/" class="brand">
+          <div class="logo-circle">
+            <img src="/static/img/logo-small.png" alt="Logo Integra" />
+          </div>
+          <span class="brand-text">INTEGRA Health & Sport</span>
+        </a>
+
+        <nav class="main-nav">
+          <a href="/">Inicio</a>
+          <a href="/nosotros.html">Nosotros</a>
+          <a href="/servicios.html">Servicios</a>
+          <a href="/contactos.html">Contacto</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <!-- ===========================
+     HERO SUPERIOR
+=========================== -->
+      <section class="contact-hero">
+        <div class="hero-card">
+          <h1>Contacta con nosotros</h1>
+          <p>
+            Estamos aquí para ayudarte. Envíanos un mensaje o visítanos en nuestro
+            centro.
+          </p>
+        </div>
+      </section>
+
+      <!-- ===========================
+     CUERPO PRINCIPAL
+=========================== -->
+      <section class="contact-body container">
+        <div class="contact-wrapper">
+          <!-- COLUMNA IZQUIERDA: FORMULARIO -->
+          <div class="form-column">
+            <h2 class="form-title">Envíanos un mensaje</h2>
+
+            <!-- Formspree placeholder URL - User needs to replace this -->
+            <form
+              action="https://formspree.io/f/xrbnllwz"
+              method="POST"
+              class="contact-form"
+              id="contact-form"
+            >
+              <!-- Campo oculto para identificar de qué página viene el mensaje -->
+              <input
+                type="hidden"
+                name="_subject"
+                value="Nuevo mensaje desde Integra Health & Sport"
+              />
+
+              <!-- Redirigir después de enviar (opcional) -->
+              <!-- <input type="hidden" name="_next" value="https://tusitio.com/gracias.html" /> -->
+
+              <!-- Evitar captcha de Formspree (solo para plan gratuito) -->
+              <input type="text" name="_gotcha" style="display: none" />
+
+              <label>
+                Nombre completo
+                <input
+                  type="text"
+                  name="name"
+                  placeholder="Tu nombre"
+                  required
+                  minlength="2"
+                />
+              </label>
+
+              <label>
+                Correo electrónico
+                <input
+                  type="email"
+                  name="email"
+                  placeholder="tucorreo@ejemplo.com"
+                  required
+                />
+              </label>
+
+              <label>
+                Teléfono
+                <input
+                  type="tel"
+                  name="phone"
+                  placeholder="Tu teléfono"
+                  pattern="[0-9]{9,15}"
+                  title="Introduce un número de teléfono válido (9-15 dígitos)"
+                />
+              </label>
+
+              <label>
+                Mensaje
+                <textarea
+                  name="message"
+                  rows="4"
+                  placeholder="¿Cómo podemos ayudarte?"
+                  required
+                  minlength="10"
+                ></textarea>
+              </label>
+
+              <button class="btn-primary" type="submit">Enviar</button>
+
+              <!-- Mensaje de estado (se mostrará con JavaScript) -->
+              <div
+                id="form-status"
+                style="margin-top: 15px; display: none"
+              ></div>
+            </form>
+          </div>
+
+          <!-- COLUMNA DERECHA: INFO + MAPA -->
+          <div class="info-column">
+            <!-- TARJETA VERDE -->
+            <div class="contact-card">
+              <h3>Información de contacto</h3>
+
+              <div class="info-item">
+                <div class="icon-circle">
+                  <img src="/static/icons/location.svg" alt="Ubicación" />
+                </div>
+                <div>
+                  <h4>Ubicació</h4>
+                  <p>Carrer de Francesc Tàrrega, 16<br />08027 Barcelona</p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="icon-circle">
+                  <img src="/static/icons/phone.svg" alt="Teléfono" />
+                </div>
+                <div>
+                  <h4>Teléfono</h4>
+                  <p>663 01 38 61</p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="icon-circle">
+                  <img src="/static/icons/gmail.svg" alt="Email" />
+                </div>
+                <div>
+                  <h4>Email</h4>
+                  <p>integracontacte@gmail.com</p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="icon-circle">
+                  <img src="/static/icons/clock.svg" alt="Horario" />
+                </div>
+                <div>
+                  <h4>Horario</h4>
+                  <p>Lun - Vie: 9:00 - 21:00<br />Sáb: 8:00 - 14:00</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- MAPA -->
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2992.486362376666!2d2.1834563!3d41.4242683!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a4bd2a0b0b0b0b%3A0x0!2zQ2FycmVyIGRlIEZyYW5jZXNjIFTDoHJyZWdhLCAxNiwgMDgwMjcgQmFyY2Vsb25h!5e0!3m2!1ses!2ses!4v1600000000000!5m2!1ses!2ses"
+                width="100%"
+                height="250"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+              >
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-col">
+          <h3>INTEGRA Health & Sport</h3>
+          <p>Centro de terapias y deporte.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contacto</h3>
+
+          <a href="https://www.facebook.com/centreintegra.cat" target="_blank">
+            <span class="icon-circle">
+              <img src="/static/icons/facebook.svg" alt="Facebook" />
+            </span>
+            Facebook
+          </a>
+
+          <a href="https://www.instagram.com/centre_integra?igsh=MWNibHo4YTM5ZmF0eA==" target="_blank">
+            <span class="icon-circle">
+              <img src="/static/icons/instagram.svg" alt="Instagram" />
+            </span>
+            Instagram
+          </a>
+
+          <a href="mailto:integracontacte@gmail.com">
+            <span class="icon-circle">
+              <img src="/static/icons/gmail.svg" alt="Correo" />
+            </span>
+            Correo
+          </a>
+
+          <a href="https://wa.me/34663013861" target="_blank">
+            <span class="icon-circle">
+              <img src="/static/icons/whatsapp.svg" alt="WhatsApp" />
+            </span>
+            WhatsApp
+          </a>
+        </div>
+
+        <div class="footer-col">
+          <h3>Dirección</h3>
+          <p>Carrer de Francesc Tàrrega, 16, Sant Andreu, Barcelona</p>
+          <div class="footer-map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2991.779790514915!2d2.1777818761913874!3d41.42229867129542!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a4bd2b40bcdfa9%3A0x59e0d23d7125b8ca!2sCentre%20Integra.%20centro%20de%20terapias!5e0!3m2!1ses!2ses!4v1764502087582!5m2!1ses!2ses"
+              width="600"
+              height="450"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            >
+            </iframe>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        © 2025 Integra Health & Sport · Todos los derechos reservados
+      </div>
+    </footer>
+  </body>
+</html>
