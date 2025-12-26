@@ -211,13 +211,13 @@ html, body {
 
 .btn.outline {
   border: 2px solid var(--green-main);
-  color: rgb(36, 35, 35);
+  color: rgb(0, 0, 0);
   background: transparent;
 }
 
 .btn.outline:hover {
   background: var(--green-light);
-  color: #0f172a;
+  color: #ffffff;
 }
 
 /* Titles */
